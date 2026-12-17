@@ -1,0 +1,8 @@
+node_modules
+.svelte-kit
+.wrangler
+.cloudflare
+.cloudflare-dry-run
+worker-configuration.d.ts
+package-lock.json
+docs/requirements/MASTER_PROMPT.md

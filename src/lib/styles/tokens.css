@@ -1,0 +1,31 @@
+:root {
+	--blue: #1677c8;
+	--lime: #d8ea35;
+	--paper: #f4f0e5;
+	--ink: #24252b;
+	--pink: #f06492;
+	--link: #07548f;
+	--surface: #ffffff;
+	--muted: #55545c;
+	--danger: #a12132;
+	--danger-surface: #fff0ef;
+	--disabled-surface: #e2dfd5;
+	--rule: #77736b;
+	--space-1: 0.25rem;
+	--space-2: 0.5rem;
+	--space-3: 0.75rem;
+	--space-4: 1rem;
+	--space-6: 1.5rem;
+	--space-8: 2rem;
+	--space-12: 3rem;
+	--control-height: 2.75rem;
+	--border-width: 2px;
+	--radius: 2px;
+	--content-width: 73.75rem;
+	--font-display: Impact, 'Arial Narrow', 'Helvetica Neue', sans-serif;
+	--font-body: Arial, Helvetica, sans-serif;
+	--font-label: 'Courier New', monospace;
+	--text-small: 0.8125rem;
+	--text-body: 1rem;
+	--text-lead: 1.0625rem;
+}

@@ -1,0 +1,14 @@
+{
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		"strict": true,
+		"allowImportingTsExtensions": true
+	},
+	"include": [
+		"src",
+		"tests/unit",
+		"vite.config.ts",
+		"drizzle.config.ts",
+		"worker-configuration.d.ts"
+	]
+}
